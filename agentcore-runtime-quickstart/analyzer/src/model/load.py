@@ -25,6 +25,6 @@ def load_model() -> GeminiModel:
     Get authenticated Gemini model client.
     """
     return GeminiModel(
-        client_args={"api_key": "AIzaSyCDkJW9WeL8vzV1LueZfwZ9Pcp_WxnVrMU"},
+        client_args={"api_key": "" + _get_api_key()},
         model_id=MODEL_ID,
     )
