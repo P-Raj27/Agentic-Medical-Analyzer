@@ -1,0 +1,89 @@
+{
+  "patientInfo": {
+    "patientId": "MR-2026-001",
+    "name": "John Doe",
+    "age": 45,
+    "gender": "Male",
+    "bloodGroup": "O+",
+    "reportDate": "2026-01-16"
+  },
+  "hematology": {
+    "hemoglobin": { "value": 12.4, "unit": "g/dL", "referenceRange": "13.0-17.0" },
+    "rbcCount": { "value": 4.2, "unit": "million/µL", "referenceRange": "4.5-5.9" },
+    "wbcCount": { "value": 8200, "unit": "/µL", "referenceRange": "4000-11000" },
+    "plateletCount": { "value": 210000, "unit": "/µL", "referenceRange": "150000-450000" },
+    "pcv": { "value": 38, "unit": "%", "referenceRange": "40-50" },
+    "mcv": { "value": 88, "unit": "fL", "referenceRange": "80-100" },
+    "mch": { "value": 29, "unit": "pg", "referenceRange": "27-33" },
+    "mchc": { "value": 33, "unit": "g/dL", "referenceRange": "32-36" },
+    "rdw": { "value": 14.2, "unit": "%", "referenceRange": "11.5-14.5" },
+    "esr": { "value": 22, "unit": "mm/hr", "referenceRange": "0-20" }
+  },
+  "differentialCount": {
+    "neutrophils": { "value": 62, "unit": "%", "referenceRange": "40-75" },
+    "lymphocytes": { "value": 28, "unit": "%", "referenceRange": "20-45" },
+    "monocytes": { "value": 6, "unit": "%", "referenceRange": "2-10" },
+    "eosinophils": { "value": 3, "unit": "%", "referenceRange": "1-6" },
+    "basophils": { "value": 1, "unit": "%", "referenceRange": "0-1" }
+  },
+  "diabetesProfile": {
+    "fastingBloodSugar": { "value": 132, "unit": "mg/dL", "referenceRange": "70-99" },
+    "postPrandialBloodSugar": { "value": 198, "unit": "mg/dL", "referenceRange": "<140" },
+    "hba1c": { "value": 7.6, "unit": "%", "referenceRange": "<5.7" }
+  },
+  "lipidProfile": {
+    "totalCholesterol": { "value": 218, "unit": "mg/dL", "referenceRange": "<200" },
+    "ldlCholesterol": { "value": 142, "unit": "mg/dL", "referenceRange": "<100" },
+    "hdlCholesterol": { "value": 38, "unit": "mg/dL", "referenceRange": ">40" },
+    "triglycerides": { "value": 210, "unit": "mg/dL", "referenceRange": "<150" },
+    "vldl": { "value": 42, "unit": "mg/dL", "referenceRange": "5-40" }
+  },
+  "liverFunctionTest": {
+    "bilirubinTotal": { "value": 1.3, "unit": "mg/dL", "referenceRange": "0.3-1.2" },
+    "bilirubinDirect": { "value": 0.4, "unit": "mg/dL", "referenceRange": "<0.3" },
+    "ast": { "value": 46, "unit": "U/L", "referenceRange": "<40" },
+    "alt": { "value": 58, "unit": "U/L", "referenceRange": "<41" },
+    "alkalinePhosphatase": { "value": 132, "unit": "U/L", "referenceRange": "44-147" },
+    "totalProtein": { "value": 6.8, "unit": "g/dL", "referenceRange": "6.0-8.3" },
+    "albumin": { "value": 3.6, "unit": "g/dL", "referenceRange": "3.5-5.0" },
+    "globulin": { "value": 3.2, "unit": "g/dL", "referenceRange": "2.0-3.5" },
+    "aG_Ratio": { "value": 1.1, "unit": "", "referenceRange": "1.0-2.2" }
+  },
+  "kidneyFunctionTest": {
+    "urea": { "value": 44, "unit": "mg/dL", "referenceRange": "15-45" },
+    "creatinine": { "value": 1.3, "unit": "mg/dL", "referenceRange": "0.7-1.2" },
+    "uricAcid": { "value": 7.4, "unit": "mg/dL", "referenceRange": "3.5-7.2" },
+    "egfr": { "value": 68, "unit": "mL/min/1.73m²", "referenceRange": ">90" }
+  },
+  "electrolytes": {
+    "sodium": { "value": 138, "unit": "mmol/L", "referenceRange": "135-145" },
+    "potassium": { "value": 4.6, "unit": "mmol/L", "referenceRange": "3.5-5.1" },
+    "chloride": { "value": 102, "unit": "mmol/L", "referenceRange": "98-107" },
+    "calcium": { "value": 8.7, "unit": "mg/dL", "referenceRange": "8.6-10.2" }
+  },
+  "thyroidProfile": {
+    "tsh": { "value": 4.8, "unit": "µIU/mL", "referenceRange": "0.4-4.0" },
+    "t3": { "value": 1.0, "unit": "ng/mL", "referenceRange": "0.8-2.0" },
+    "t4": { "value": 6.1, "unit": "µg/dL", "referenceRange": "5.0-12.0" }
+  },
+  "vitaminsAndMinerals": {
+    "vitaminB12": { "value": 210, "unit": "pg/mL", "referenceRange": "200-900" },
+    "vitaminD": { "value": 18, "unit": "ng/mL", "referenceRange": "30-100" },
+    "iron": { "value": 54, "unit": "µg/dL", "referenceRange": "60-170" },
+    "ferritin": { "value": 32, "unit": "ng/mL", "referenceRange": "30-400" }
+  },
+  "infectionMarkers": {
+    "crp": { "value": 6.2, "unit": "mg/L", "referenceRange": "<3.0" },
+    "procalcitonin": { "value": 0.12, "unit": "ng/mL", "referenceRange": "<0.1" }
+  },
+  "remarks": {
+    "summary": "Findings suggest uncontrolled diabetes, dyslipidemia, mild anemia, fatty liver pattern, vitamin D deficiency, and early renal impairment.",
+    "recommendations": [
+      "Optimize glycemic control",
+      "Lifestyle modification",
+      "Repeat LFT and KFT in 3 months",
+      "Vitamin D supplementation",
+      "Cardiology evaluation if chest symptoms persist"
+    ]
+  }
+}
